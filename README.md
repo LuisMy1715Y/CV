@@ -1,6 +1,6 @@
 # `>_` CV · Luis Miguel Hernández Suárez
 
-**Desarrollador de Software Junior** — Construyo interfaces web claras y las APIs que las respaldan.
+**Desarrollador FullStack** — Construyo interfaces web claras y las APIs que las respaldan.
 
 Hoja de vida web, lista para imprimir en A4, con el mismo sistema visual de mi [portafolio](https://portafolioweb-wine.vercel.app/).
 
@@ -22,8 +22,8 @@ Hoja de vida web, lista para imprimir en A4, con el mismo sistema visual de mi [
 
 | Sección | Qué incluye |
 | --- | --- |
-| Experiencia | LucidBot (soporte, implementación de IA y supervisión) y Homecenter Sodimac |
-| Proyectos | LucidRealtor, Novition y Portafolio Web |
+| Experiencia | LucidBot (desarrollo FullStack, supervisión, implementación de IA y soporte) y Homecenter Sodimac |
+| Proyectos | LucidHome, Novition y Portafolio Web |
 | Habilidades | Frontend, Backend y APIs, Herramientas |
 | Educación | Ingeniería de Software — I.U. Pascual Bravo |
 | Certificaciones | LucidAcademy, React, Next.js y Desarrollo Frontend |
